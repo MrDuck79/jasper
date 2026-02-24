@@ -1,0 +1,9 @@
+{
+  "your_name": "Tu Nombre Aquí",
+  "your_company": "Tu Empresa Aquí",
+  "your_role": "Tu Cargo Aquí",
+  "context": "Descripción breve de qué hace tu empresa o producto (ayuda a Claude a personalizar mejor)",
+  "base_message": "Hola {first_name}, vi tu perfil y me llamó la atención tu trabajo como {title} en {company}. En [Tu Empresa] ayudamos a empresas como la tuya a [beneficio principal]. ¿Tendrías 15 minutos esta semana para explorar si podemos aportarte valor?",
+  "delay_between_requests": 1.0,
+  "language": "es"
+}
